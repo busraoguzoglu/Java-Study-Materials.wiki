@@ -59,17 +59,17 @@ More precisely, these two loops are interchangable:
 
 ```java
 for (i = initialValue; i < endValue; i++) {
- // Loop body
- ...
+    // Loop body
+    statements;
 }
 ```
 
 ```java
 i = initialValue; // Initialize loop control variable 
 while (i < endValue) {
- // Loop body
- ...
- i++; // Adjust loop control variable
+    // Loop body
+    statements;
+    i++; // Adjust loop control variable
 }
 ```
 
