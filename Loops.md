@@ -6,8 +6,8 @@
 ### Syntax:
 ```java
 while (loop-continuation-condition) {
- // Loop body
- statements;
+    // Loop body
+    statements;
 }
 ```
 
@@ -31,8 +31,8 @@ while (loop-continuation-condition) {
 ```java
 for (type var : array) 
 { 
-// Loop body
-statements using var;
+    // Loop body
+    statements using var;
 }
 ```
 
