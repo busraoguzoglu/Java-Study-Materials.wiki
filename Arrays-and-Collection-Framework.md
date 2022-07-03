@@ -22,6 +22,12 @@ Can be combined in one statement:
 type[] myArray = new type[size];
 ```
 
+If elements are already known, declaration/instantiation can be done in the following way:
+
+```java
+int[] nums = {1, 2, 1, 1, 3};
+``` 
+
 ## 2. Multidimensional Arrays:
 
 ## 3. ArrayList:
