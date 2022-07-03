@@ -30,6 +30,15 @@ int[] nums = {1, 2, 1, 1, 3};
 
 ## 2. Multidimensional Arrays:
 
+### Declaration and Instantiation:
+
+Similar to a 1D array but adding more dimensions:
+
+```java
+int[][] intArray = new int[10][20]; //a 2D array or matrix
+int[][][] intArray = new int[10][20][10]; //a 3D array
+```
+
 ## 3. ArrayList:
 
 ## 4. LinkedList:
