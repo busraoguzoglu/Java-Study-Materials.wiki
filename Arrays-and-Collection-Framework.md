@@ -49,6 +49,10 @@ ArrayList<Type> arrName = new ArrayList<Type>();
 
 ## 4. LinkedList:
 
+```java
+LinkedList<Type> linkedListName = new LinkedList<Type>();
+```
+
 ## 5. Stack and Queue:
 
 ## 6. Set (HashSet):
