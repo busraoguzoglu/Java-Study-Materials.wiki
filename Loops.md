@@ -5,7 +5,8 @@
 
 ### Syntax:
 ```java
-while (loop-continuation-condition) {
+while (loop-continuation-condition) 
+{
     // Loop body
     statements;
 }
@@ -41,7 +42,7 @@ It is same as this for loop:
 ```java
 for (int i=0; i<arr.length; i++) 
 { 
-// Loop body
+    // Loop body
     type var = arr[i];
     statements using var;
 }
