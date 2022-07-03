@@ -16,7 +16,9 @@ while (loop-continuation-condition)
 
 ## 2. Do-while Loop:
 
-* Unlike regular while loop, do-while loop it always executed at least once.
+* Unlike regular while loop, do-while loop it always executed at least once, since loop body is executed before the `loop-continuation-condition` is evaluated.
+* while statement behaves the same way as the regular while loop.
+* while and do-while loops can be easily converted but using one or the other can be beneficial in some scenarios.
 
 ### Syntax:
 
