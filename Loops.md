@@ -45,7 +45,7 @@ for (initial-action; loop-continuation-condition;
 }
 ```
 
-It can be converted to a while loop in the following way:
+It can be converted to a while loop:
 
 ```java
 initial-action;
@@ -55,6 +55,24 @@ while (loop-continuation-condition) {
     action-after-each-iteration;
 }
 ```
+More precisely, these two loops are interchangable:
+
+```java
+for (i = initialValue; i < endValue; i++) {
+ // Loop body
+ ...
+}
+```
+
+```java
+i = initialValue; // Initialize loop control variable 
+while (i < endValue) {
+ // Loop body
+ ...
+ i++; // Adjust loop control variable
+}
+```
+
 
 ## 4. For-each Loop:
 
