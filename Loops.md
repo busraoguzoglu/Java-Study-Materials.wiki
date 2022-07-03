@@ -8,7 +8,8 @@
 
 ## 4. For-each Loop:
 
-We generally use this type of loop to iterate over the elements of a list of items. (Could be an ArrayList as an example)
+* We generally use this type of loop to iterate over the elements of a list of items. (Could be an ArrayList as an example)
+* If we want to keep track of the index, or we want to skip some elements, it is better to use normal for loop.
 
 ### Syntax:
 
