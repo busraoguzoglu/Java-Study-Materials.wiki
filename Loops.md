@@ -109,3 +109,23 @@ for (int i=0; i<arr.length; i++)
 
 ## 6. Break & Continue:
 
+`break` keyword inside the loop is used to break the loop (even though the loop is supposed to continue according to the condition)
+
+```java
+for (int i = 0; i < 10; i++) {
+    // Terminate the loop when i is 5
+    if (i == 5)
+        break;
+}
+```
+
+`continue` keyword inside the loop is used for skipping, as an example:
+
+```java
+for (int i = 0; i < 10; i++) {
+    // If the number is 2
+    // skip and continue
+    if (i == 2)
+        continue;
+}
+```
