@@ -4,6 +4,7 @@
 
 * In while loop, the `loop-continuation-condition` acts like an if statement. The loop will execute the `statements` repeatedly when the `loop-continuation-condition` is true.
 * In the loop body, we need to have an update statement that will eventually make the `loop-continuation-condition` false, so the loop will terminate.
+* While loop is generally used when the number of repetitions is not fixed. (Example: Continue until getting a certain input from the user)
 
 ### Syntax:
 ```java
@@ -33,7 +34,7 @@ do {
 
 ## 3. For Loop:
 
-* A for loop is generally used when we want to iterate over a list of elements or when we want to precisely control how many times the loop will execute.
+* A for loop is generally used when we want to iterate over a list of elements or the number of repetitions is known in advance. (Example: If you want to write "Hello World" for 100 times, or if you have a list to iterate over, you already know the number of repetitions.)
 * You can convert a for loop to a while loop, but sometimes using one over the other is easier. When we want to iterate over an index or want to count, a for loop provides a more compact version of a while loop, therefore it is preferred.
 
 ### Syntax:
