@@ -16,6 +16,11 @@ while (loop-continuation-condition)
 
 ## 2. Do-while Loop:
 
+do { 
+    // Loop body;
+    Statement(s);
+} while (loop-continuation-condition);
+
 
 ### Syntax:
 
