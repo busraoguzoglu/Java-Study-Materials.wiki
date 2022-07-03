@@ -23,7 +23,7 @@ while (loop-continuation-condition)
 ```java
 do { 
     // Loop body;
-    Statement(s);
+    statements;
 } while (loop-continuation-condition);
 ```
 
