@@ -2,7 +2,7 @@
 
 ## 1. While Loop:
 
-* In while loop, the `loop-continuation-condition` acts like an if statement. The loop will execute the `statements` repeatedly when the loop-continuation-condition is true.
+* In while loop, the `loop-continuation-condition` acts like an if statement. The loop will execute the `statements` repeatedly when the `loop-continuation-condition` is true.
 * In the loop body, we need to have an update statement that will eventually make the `loop-continuation-condition` false, so the loop will terminate.
 
 ### Syntax:
