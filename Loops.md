@@ -33,6 +33,8 @@ do {
 
 ## 3. For Loop:
 
+* A for loop is generally used when we want to iterate over a list of elements or when we want to precisely control how many times the loop will execute.
+* You can convert a for loop to a while loop, but sometimes using one over the other is easier. When we want to iterate over an index or want to count, a for loop provides a more compact version of a while loop, therefore it is preferred.
 
 ### Syntax:
 
