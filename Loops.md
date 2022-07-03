@@ -12,24 +12,22 @@ We generally use this type of loop to iterate over the elements of a list of ite
 
 ### Syntax:
 
-`for (type var : array) `
-
-`{ `
-
-    `statements using var;`
-
-`}`
+```java
+for (type var : array) 
+{ 
+statements using var;
+}
+```
 
 It is same as this for loop:
 
-`for (int i=0; i<arr.length; i++) `
+```java
+for (int i=0; i<arr.length; i++) 
+{ 
+    type var = arr[i];
+    statements using var;
+}
+```
 
-`{ `
-
-    `type var = arr[i];`
-
-    `statements using var;`
-
-`}`
 
 ## 5. Nested Loops:
