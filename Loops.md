@@ -11,6 +11,7 @@ while (loop-continuation-condition)
 {
     // Loop body
     statements;
+    update-statement;
 }
 ```
 
@@ -26,6 +27,7 @@ while (loop-continuation-condition)
 do { 
     // Loop body;
     statements;
+    update-statement;
 } while (loop-continuation-condition);
 ```
 
@@ -33,6 +35,26 @@ do {
 
 
 ### Syntax:
+
+
+```java
+for (initial-action; loop-continuation-condition; 
+    action-after-each-iteration) {
+    // Loop body;
+    statements;
+}
+```
+
+It can be converted to a while loop in the following way:
+
+```java
+initial-action;
+while (loop-continuation-condition) {
+    // Loop body;
+    statements;
+    action-after-each-iteration;
+}
+```
 
 ## 4. For-each Loop:
 
