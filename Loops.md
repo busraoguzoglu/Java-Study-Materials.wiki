@@ -16,13 +16,16 @@ while (loop-continuation-condition)
 
 ## 2. Do-while Loop:
 
+* Unlike regular while loop, do-while loop it always executed at least once.
+
+### Syntax:
+
+```java
 do { 
     // Loop body;
     Statement(s);
 } while (loop-continuation-condition);
-
-
-### Syntax:
+```
 
 ## 3. For Loop:
 
