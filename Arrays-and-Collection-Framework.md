@@ -41,7 +41,7 @@ int[][][] intArray = new int[10][20][10]; //a 3D array
 
 ## 3. ArrayList:
 
-* ArrayLists are dynamic, unlike arrays. This makes them easier to use when there will be lots of manipulations to the array (adding and deleting many elements)
+ArrayLists are dynamic, unlike arrays. This makes them easier to use when there will be lots of manipulations to the array (adding and deleting many elements)
 
 ```java
 ArrayList<Type> arrName = new ArrayList<Type>();
