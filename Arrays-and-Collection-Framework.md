@@ -134,8 +134,18 @@ LinkedList<Type> linkedListName = new LinkedList<Type>();
 
 `add` and `remove` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
 
-## 5. Stack and Queue:
+## 5. Stack:
 
-## 6. Set (HashSet):
+Stack class can easily be implemented using a different data structure like an array, or ArrayList.
 
-## 7. Map (HashMap):
+Collections framework has a stack class that has the classical functionality of a stack data structure. It is based on last-in-first-out (LIFO) principle.
+
+Stack class has functions like `push()`, `pop()` and `peek()`, instead of `add()` or `remove()`.
+
+Stack is useful to solve some classical programming problems like checking matching paranthesis or checking regular expressions.
+
+## 6. Queue:
+
+## 7. Set (HashSet):
+
+## 8. Map (HashMap):
