@@ -92,13 +92,22 @@ ArrayList<Type> arrName = new ArrayList<Type>();
 ArrayList<String> myList = new ArrayList<>();
   
 // Adding elements
-al.add("First");
+myList.add("First");
 
 // Adding to specific index
-al.add(1, "Second");
+myList.add(1, "Second");
 
 // Setting element at specific index
-al.set(1, "Element two");
+myList.set(1, "Element two");
+
+// Removing element at specific index
+myList.remove(1);
+
+// Removing specific element
+myList.remove("First");
+
+// Get element at index
+String new = myList.get(0);
 ```
 
 ## 4. LinkedList:
