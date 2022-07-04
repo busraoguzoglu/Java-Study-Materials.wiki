@@ -120,7 +120,7 @@ LinkedList<Type> linkedListName = new LinkedList<Type>();
 
 `add` and `remove` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
 
-Linked list in collections framework is implemented as doubly linked list, this means that nodes have a pointer to both next and previous node.
+Linked list in collections framework is implemented as doubly linked list, this means that nodes contain pointers (data fields as references) to both next and previous node in the list. (Normally, linked list nodes only have references to next node as one of their data field.)
 
 ## 5. Stack and Queue:
 
