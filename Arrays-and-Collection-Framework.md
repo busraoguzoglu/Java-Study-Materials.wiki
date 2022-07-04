@@ -65,6 +65,8 @@ data_type[][] arrName = {
                         };
 ```
 
+### Accessing and Editing Elements:
+
 We can use nested loops to add elements to a multi-dimensional array, as an example:
 
 ```java
