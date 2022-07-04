@@ -65,7 +65,7 @@ data_type[][] arrName = {
                         };
 ```
 
-We can use a nested for loop to add elements to a multi-dimensional array, as an example:
+We can use nested loops to add elements to a multi-dimensional array, as an example:
 
 ```java
 for (int i = 1; i <= 9; i++) {
