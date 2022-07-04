@@ -179,3 +179,29 @@ for (int i = 0; i < 10; i++) {
         continue;
 }
 ```
+
+## 7. Infinite Loops:
+
+Infinite for loop:
+
+```java
+for(;;){  
+    //code to be executed  
+} 
+```
+
+Infinite while loop:
+
+```java
+while(true){
+    //code to be executed
+}
+```
+
+Infinite do-while loop:
+
+```java
+do{
+    //code to be executed
+}while(true);
+```
