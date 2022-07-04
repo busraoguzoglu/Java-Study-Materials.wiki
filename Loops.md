@@ -106,6 +106,22 @@ for (int i=0; i<arr.length; i++)
 
 ## 5. Nested Loops:
 
+* If a loop exists inside the loop body of another loop, it's called a nested loop.
+
+### Syntax:
+
+```java
+// outer loop
+for (int i = 1; i <= 5; ++i) {
+  // codes
+
+  // inner loop
+  for(int j = 1; j <=2; ++j) {
+    // codes
+  }
+..
+}
+```
 
 ## 6. Break & Continue:
 
