@@ -1,4 +1,4 @@
-Welcome to the Java-Study-Materials wiki!
+This wiki contains simple study materials for beginners.
 
 # Topics:
 
