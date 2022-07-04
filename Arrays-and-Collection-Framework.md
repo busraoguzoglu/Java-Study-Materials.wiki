@@ -85,6 +85,22 @@ ArrayLists are dynamic, unlike arrays. This makes them easier to use when there 
 ArrayList<Type> arrName = new ArrayList<Type>();
 ```
 
+### Accessing and Editing Elements:
+
+```java
+// Creating an Arraylist object of string type
+ArrayList<String> myList = new ArrayList<>();
+  
+// Adding elements
+al.add("First");
+
+// Adding to specific index
+al.add(1, "Second");
+
+// Setting element at specific index
+al.set(1, "Element two");
+```
+
 ## 4. LinkedList:
 
 ```java
