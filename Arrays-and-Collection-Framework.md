@@ -56,6 +56,15 @@ int[][] intArray = new int[10][20]; //a 2D array or matrix
 int[][][] intArray = new int[10][20][10]; //a 3D array
 ```
 
+Same as 1D arrays, if the elements are known declaration can be done in the following manner: (R1C1 corresponds to row 1 column 1)
+
+```java
+data_type[][] arrName = {
+                        {valueR1C1, valueR1C2, ....}, 
+                        {valueR2C1, valueR2C2, ....}
+                        };
+```
+
 ## 3. ArrayList:
 
 ArrayLists are dynamic, unlike arrays. This makes them easier to use when there will be lots of manipulations to the array (adding and deleting many elements)
