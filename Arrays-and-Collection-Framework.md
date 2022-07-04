@@ -42,6 +42,15 @@ cities[0] = "Ankara";
 
 Similar to a 1D array but adding more dimensions:
 
+### Syntax:
+
+```java
+data_type[1st dimension][2nd dimension][]..[Nth dimension] 
+array_name = new data_type[size1][size2]….[sizeN];
+```
+
+As an example:
+
 ```java
 int[][] intArray = new int[10][20]; //a 2D array or matrix
 int[][][] intArray = new int[10][20][10]; //a 3D array
