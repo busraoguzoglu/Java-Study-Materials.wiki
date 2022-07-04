@@ -182,6 +182,8 @@ for (int i = 0; i < 10; i++) {
 
 ## 7. Infinite Loops:
 
+Infinite loops can be useful in a small number of scenarios, however, they are often caused by errors in our program. We generally want to avoid making our loops infinite.
+
 Infinite for loop:
 
 ```java
