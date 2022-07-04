@@ -16,6 +16,8 @@ while (loop-continuation-condition)
 }
 ```
 
+
+
 ## 2. Do-while Loop:
 
 * Unlike regular while loop, do-while loop it always executed at least once, since loop body is executed before the `loop-continuation-condition` is evaluated.
@@ -47,6 +49,16 @@ for (initial-action; loop-continuation-condition;
     statements;
 }
 ```
+
+### Example:
+
+Code that prints numbers from 1 to 10:
+
+```java
+for(int i=1;i<=10;i++){  
+    System.out.println(i);  
+}
+```  
 
 It can be converted to a while loop:
 
@@ -122,6 +134,28 @@ for (int i = 1; i <= 5; ++i) {
 ..
 }
 ```
+
+### Example:
+
+Code that prints a half pyramid:
+
+```java
+for(int i=1;i<=5;i++){  
+    for(int j=1;j<=i;j++){  
+        System.out.print("* ");  
+}  
+```
+
+Output:
+
+```java
+* 
+* * 
+* * * 
+* * * * 
+* * * * *
+```
+
 
 ## 6. Break & Continue:
 
