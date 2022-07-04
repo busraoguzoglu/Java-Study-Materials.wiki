@@ -65,6 +65,16 @@ data_type[][] arrName = {
                         };
 ```
 
+We can use a nested for loop to add elements to a multi-dimensional array, as an example:
+
+```java
+for (int i = 1; i <= 9; i++) {
+       for (int j = 1; j <= 9; j++) {
+            intArray[i][j] = i*j;
+       }
+}
+```
+
 ## 3. ArrayList:
 
 ArrayLists are dynamic, unlike arrays. This makes them easier to use when there will be lots of manipulations to the array (adding and deleting many elements)
