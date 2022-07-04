@@ -87,26 +87,38 @@ ArrayList<Type> arrName = new ArrayList<Type>();
 
 ### Accessing and Editing Elements:
 
+Creating an Arraylist object of string type
 ```java
-// Creating an Arraylist object of string type
 ArrayList<String> myList = new ArrayList<>();
+```
   
-// Adding elements
+Adding elements
+```java
 myList.add("First");
+```
 
-// Adding to specific index
+Adding to specific index
+```java
 myList.add(1, "Second");
+```
 
-// Setting element at specific index
+Setting element at specific index
+```java
 myList.set(1, "Element two");
+```
 
-// Removing element at specific index
+Removing element at specific index
+```java
 myList.remove(1);
+```
 
-// Removing specific element
+Removing specific element
+```java
 myList.remove("First");
+```
 
-// Get element at index
+Get element at index
+```java
 String new = myList.get(0);
 ```
 
