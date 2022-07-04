@@ -205,3 +205,9 @@ do{
     //code to be executed
 }while(true);
 ```
+
+## Summary: Which loop to use?
+
+* If the number of iterations is fixed, for loop is a simple and readable option and it is used most commonly in this scenario.
+* If we do not know how many times we want to execute the loop body, or if it is bound to a condition other than a count, while loop is recommended.
+* If we decide to use while loop over the for loop but we need to execute the loop body at least once, we can use do-while loop.
