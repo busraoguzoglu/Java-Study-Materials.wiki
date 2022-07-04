@@ -27,6 +27,14 @@ If elements are already known, declaration/instantiation can be done in the foll
 ```java
 int[] nums = {1, 2, 1, 1, 3};
 ``` 
+### Accessing and Editing Elements:
+
+```java
+String[] cities = {"Eskisehir", "Istanbul", "Izmir"};
+System.out.println(cities[0]);
+
+cities[0] = "Ankara";
+```
 
 ## 2. Multidimensional Arrays:
 
