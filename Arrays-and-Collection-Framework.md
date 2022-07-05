@@ -120,6 +120,10 @@ Linked list in collections framework is implemented as doubly linked list, this 
 LinkedList<Type> linkedListName = new LinkedList<Type>();
 ```
 
+<img width="334" alt="linkedlist" src="https://user-images.githubusercontent.com/29690271/177411093-6b413eb4-decb-46f5-87b6-359395b18217.PNG">
+
+
+
 ### Accessing and Editing Elements:
 
 `add()` and `remove()` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
