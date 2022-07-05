@@ -132,7 +132,7 @@ LinkedList<Type> linkedListName = new LinkedList<Type>();
 
 ### Accessing and Editing Elements:
 
-`add` and `remove` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
+`add()` and `remove()` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
 
 ## 5. Stack:
 
@@ -145,6 +145,15 @@ Stack class has functions like `push()`, `pop()` and `peek()`, instead of `add()
 Stack is useful to solve some classical programming problems like checking matching paranthesis or checking regular expressions.
 
 ## 6. Queue:
+
+Similar to stack, a queue can be easily implemented using a different data structure like an array, or ArrayList.
+
+Unlike stack, queue in collections is an `interface`, an interface is different than a class, details are explained in the classes section.
+
+Queue structure is based on first-in-first-out (FIFO) principle, like a regular queue that we form in real life.
+
+Queue has functions `add()`, and `remove()` they can be used similarly to LinkedList or ArrayList.
+
 
 ## 7. Set (HashSet):
 
