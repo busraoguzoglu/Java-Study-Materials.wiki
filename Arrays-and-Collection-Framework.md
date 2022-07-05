@@ -152,6 +152,9 @@ Queue structure is based on first-in-first-out (FIFO) principle, like a regular 
 
 Queue has functions `add()`, and `remove()` they can be used similarly to LinkedList or ArrayList.
 
+<img width="333" alt="queue" src="https://user-images.githubusercontent.com/29690271/177413681-daf0a495-f7f4-43a3-990a-d50412556b06.PNG">
+
+
 
 ## 7. Set (HashSet):
 
