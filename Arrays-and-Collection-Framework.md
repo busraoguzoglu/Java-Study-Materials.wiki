@@ -87,38 +87,28 @@ ArrayList<Type> arrName = new ArrayList<Type>();
 
 ### Accessing and Editing Elements:
 
-Creating an Arraylist object of string type
+Methods like add() and remove() are implemented in a similar way in most of the other collections data structures and can be used in the same way. Example usage are given below:
+
 ```java
+// Creating an Arraylist object of string type
 ArrayList<String> myList = new ArrayList<>();
-```
-  
-Adding elements
-```java
+
+// Adding elements
 myList.add("First");
-```
 
-Adding to specific index
-```java
+// Adding to specific index
 myList.add(1, "Second");
-```
 
-Setting element at specific index
-```java
+// Setting element at specific index
 myList.set(1, "Element two");
-```
 
-Removing element at specific index
-```java
+// Removing element at specific index
 myList.remove(1);
-```
 
-Removing specific element
-```java
+// Removing specific element
 myList.remove("First");
-```
 
-Get element at index
-```java
+// Get element at index
 String new = myList.get(0);
 ```
 
