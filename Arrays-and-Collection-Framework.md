@@ -134,6 +134,10 @@ Stack class has functions like `push()`, `pop()` and `peek()`, instead of `add()
 
 Stack is useful to solve some classical programming problems like checking matching paranthesis or checking regular expressions.
 
+<img width="521" alt="stack" src="https://user-images.githubusercontent.com/29690271/177409805-41faeee3-5f66-48c3-8ff1-847d67751597.PNG">
+
+
+
 ## 6. Queue:
 
 Similar to stack, a queue can be easily implemented using a different data structure like an array, or ArrayList.
