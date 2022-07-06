@@ -128,6 +128,29 @@ LinkedList<Type> linkedListName = new LinkedList<Type>();
 
 `add()` and `remove()` functions can be used in the same way as `ArrayList`. However, it is important to understand how a linked list works internally.
 
+An example usage of most common functions is given below:
+
+```java
+LinkedList<String> linkedList = new LinkedList<>();
+
+linkedList.add("Dog");
+linkedList.add("Cat");
+linkedList.add("Cow");
+System.out.println("LinkedList: " + linkedList);
+
+linkedList.add(1, "Horse");
+
+linkedList.set(2, "Van Cat");
+System.out.println("Updated LinkedList: " + linkedList);
+```
+
+Output:
+
+```java
+LinkedList: [Dog, Cat, Cow]
+Updated LinkedList: [Dog, Horse, Van Cat, Cow]
+```
+
 ## 5. Stack:
 
 Stack class can easily be implemented using a different data structure like an array, or ArrayList.
