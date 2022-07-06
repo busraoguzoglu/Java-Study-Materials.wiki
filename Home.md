@@ -6,9 +6,9 @@ This wiki contains simple study materials for beginners.
 
 ## 2. Arrays and Collection Framework: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Arrays-and-Collection-Framework)
 
-## Extra: Exception Handling: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Exception-Handling)
-
 ## 3. Methods: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Methods)
+
+## Extra: Exception Handling: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Exception-Handling)
 
 ## 4. Classes: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Classes)
 
