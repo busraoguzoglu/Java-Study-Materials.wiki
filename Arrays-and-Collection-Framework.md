@@ -215,3 +215,22 @@ HashSet<String> set = new HashSet<String>();
 ```
 
 ## 8. Map (HashMap):
+
+HashMap is similar to a HashTable, which generally has a table that maps keys to values.
+
+It stores the data in pairs; **Key** and **Value**, unlike other structures.
+
+It helps us to access the values using an index of a different type, generally an integer. Imagine you will have a list of long string values, it would be easier to assign keys to them and access those elements via those keys.
+
+One thing to keep in mind: When inserting an element if you use a key that is already used, the element of that key will be replaced.
+
+```java
+HashMap<String, Integer> map = new HashMap<String, Integer>();
+map.put("A", 10);
+```
+
+Get the corresponding value of a key using get() method:
+
+```java
+map.get(10);
+```
