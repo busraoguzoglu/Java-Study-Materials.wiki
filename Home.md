@@ -10,6 +10,8 @@ This wiki contains simple study materials for beginners.
 
 ## Extra: Exception Handling: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Exception-Handling)
 
+## Extra: Sorting Algorithms: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Sorting-Algorithms)
+
 ## 4. Classes: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Classes)
 
 ## 5. Inheritance and Polymorphism: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Inheritance-and-Polymorphism)
