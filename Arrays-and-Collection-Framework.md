@@ -170,7 +170,11 @@ Stack class can easily be implemented using a different data structure like an a
 
 Collections framework has a stack class that has the classical functionality of a stack data structure. It is based on last-in-first-out (LIFO) principle.
 
-Stack class has functions like `push()`, `pop()` and `peek()`, instead of `add()` or `remove()`.
+```java
+Stack<String> stack = new Stack<String>();
+```
+
+Stack class has functions like `push()`, `pop()` and `peek()`, `add()` or `remove()` can also be used however with algorithms that use stack, we use generally use push and pop.
 
 Stack is useful to solve some classical programming problems like checking matching paranthesis or checking regular expressions.
 
