@@ -142,6 +142,10 @@ linkedList.add(1, "Horse");
 
 linkedList.set(2, "Van Cat");
 System.out.println("Updated LinkedList: " + linkedList);
+
+ linkedList.remove(3);
+ linkedList.remove("Horse");
+ System.out.println("Updated LinkedList: " + linkedList);
 ```
 
 Output:
@@ -149,6 +153,7 @@ Output:
 ```java
 LinkedList: [Dog, Cat, Cow]
 Updated LinkedList: [Dog, Horse, Van Cat, Cow]
+Updated LinkedList: [Dog, Van Cat]
 ```
 
 ## 5. Stack:
