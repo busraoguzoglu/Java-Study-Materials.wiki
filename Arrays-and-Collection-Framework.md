@@ -156,6 +156,14 @@ Updated LinkedList: [Dog, Horse, Van Cat, Cow]
 Updated LinkedList: [Dog, Van Cat]
 ```
 
+Iterating through a LinkedList and other collections can be done easily using a foreach loop:
+
+```java
+for(String animal: animals) {
+    System.out.print(animal);
+}
+```
+
 ## 5. Stack:
 
 Stack class can easily be implemented using a different data structure like an array, or ArrayList.
