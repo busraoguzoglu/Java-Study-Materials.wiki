@@ -190,12 +190,28 @@ Unlike stack, queue in collections is an `interface`, an interface is different 
 
 Queue structure is based on first-in-first-out (FIFO) principle, like a regular queue that we form in real life.
 
-Queue has functions `add()`, and `remove()` they can be used similarly to LinkedList or ArrayList.
-
 <img width="333" alt="queue" src="https://user-images.githubusercontent.com/29690271/177413681-daf0a495-f7f4-43a3-990a-d50412556b06.PNG">
 
+We can use PriorityQueue class to test out its functions, it has functions `add()`, and `remove()` that can be used similarly to LinkedList or ArrayList. It also has `poll()` method which returns the head of the queue (dequeue).
 
+```java
+Queue<String> pq = new PriorityQueue<>();
+```
 
 ## 7. Set (HashSet):
+
+HashSet is different than the previous data structures.
+
+It contains a **Hash Table**, and stores its elements using a mechanism called **hashing**, so unlike other structures, the order of the elements in HashSet is not concrete.
+
+It only contains unique elements. Remember that a list can contain duplicate elements.
+
+Search operations are generally faster if we use a hash table, therefore if we need to do lots of searching and will have unique elements, it can be better to use a HashSet over an ArrayList.
+
+Usage and functions are very similar to other structures however it is important to understand how they work internally.
+
+```java
+HashSet<String> set = new HashSet<String>();
+```
 
 ## 8. Map (HashMap):
