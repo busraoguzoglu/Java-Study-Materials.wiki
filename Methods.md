@@ -42,3 +42,12 @@ When we call max with `input1` and `input2`, they are **Argument Values**. They 
 
 Result is passed to the output variable `o`.
 
+### Activation Record and Call Stack:
+
+When a method is called, an **activation record** (or activation frame) is created. It has the parameters and other variables of the method.
+
+When an activation record is created for a method, it is stored in an area of the memory, referred as **call stack**. Call stack can also be called as runtime stack, machine stack or just stack.
+
+When a new method is called inside a method, the caller method's activation record stays and a new activation method is created for the method that has been called.
+
+When a method returns, its activation record is removed from the stack.
