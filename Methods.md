@@ -102,4 +102,6 @@ public class AppPassValueReference {
         b[0] = 2;
     }
 }
-```
+``
+<img width="298" alt="passbyvaluereference" src="https://user-images.githubusercontent.com/29690271/177942238-5f74bb93-9bb7-4bd0-81ff-70188331eba3.PNG">
+`
