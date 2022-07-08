@@ -51,3 +51,28 @@ When an activation record is created for a method, it is stored in an area of th
 When a new method is called inside a method, the caller method's activation record stays and a new activation method is created for the method that has been called.
 
 When a method returns, its activation record is removed from the stack.
+
+**Example:**
+
+```java
+public class AppMethods {
+    public static void main(String[] args) {
+        int input1 = 5;
+        int input2 = 8;
+        int o = max(input1,input2); 
+        System.out.println("Bigger number is: " + o);
+}
+    private static int max(int a, int b) {
+        int result = a;
+        if (b > a) 
+        result = b;
+        foo(result);
+        return result;
+    }
+
+    private static void foo(int result) {
+        System.out.println("Foo works");
+    }
+}
+```
+
