@@ -78,3 +78,28 @@ public class AppMethods {
 
 <img width="571" alt="callstack" src="https://user-images.githubusercontent.com/29690271/177938065-82750c75-10cf-441c-b797-bbe4e76a68e3.PNG">
 
+### Pass by Value vs Pass by Reference:
+
+The arguments are passed by value to parameters when invoking a method, but it is only applicable to primitive types: int, long, float, double, 
+boolean (for example, not an array)
+
+This means that variables in the caller method are not affected by changes made to the parameters inside the method, if they are primitive type.
+
+How do we pass non primitive types? **Pass by Reference**. We can see how that works is an example:
+
+```java
+public class AppPassValueReference {
+    public static void main(String[] args) {
+        int age = 23; // primitive type
+        int[] numbers = {8,5,3}; // array is a reference type
+        System.out.println("Before: Age=" + age + ", Numbers=" + Arrays.toString(numbers));
+        modifyValues(age, numbers);
+        System.out.println("After : Age=" + age + ", Numbers=" + Arrays.toString(numbers));
+    }
+    
+    private static void modifyValues(int age, int[] b) {
+        age = 2;
+        b[0] = 2;
+    }
+}
+```
