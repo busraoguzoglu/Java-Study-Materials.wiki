@@ -171,6 +171,7 @@ for (int i = 1; i <= 4; i++)
 
 This code does not work:
 
+```java
 public static void main(String[] args) 
 {
     int a = 4;
@@ -180,6 +181,7 @@ public static void main(String[] args)
 private static void printValues() {
     System.out.println("a is " + a + ", b is : " + b);
 }
+```
 
 Scope of a and b is only their block, they cannot be referenced outside the main method. (We could pass them as parameters to printValues function.)
 
