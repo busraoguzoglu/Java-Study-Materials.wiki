@@ -130,3 +130,24 @@ public static double max(double num1, double num2, double num3) { /** Return the
     return max(max(num1, num2), num3);
 }
 ```
+
+### Variable Length Arguments:
+
+You can pass a variable number of arguments of the same type to a method.
+
+Only one variable-length parameter may be specified in a method, and this parameter must be the last parameter
+
+Java treats a variable-length parameter as an array
+
+```java
+public static void main(String[] args) {
+    printMax(34, 3, 3, 2, 56.5); // printMax method can process variable number of arguments 
+    printMax(4,6); // printMax method can process variable number of arguments
+    printMax(new double[]{1, 2, 3}); // You can give an array as an argument
+}
+public static void printMax(double... numbers) {
+    if (numbers.length == 0) {
+        System.out.println("No argument passed");
+    return;
+}
+```
