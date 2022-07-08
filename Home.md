@@ -8,8 +8,6 @@ This wiki contains simple study materials for beginners.
 
 ## 3. Methods: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Methods)
 
-## Extra: Pass by Value vs Pass by Reference: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Pass-by-Value-Pass-by-Reference)
-
 ## Extra: Exception Handling: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Exception-Handling)
 
 ## Extra: Sorting Algorithms: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Sorting-Algorithms)
