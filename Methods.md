@@ -151,3 +151,48 @@ public static void printMax(double... numbers) {
     return;
 }
 ```
+
+### Variable Scope:
+
+The scope of a variable is the part of the program where the variable can be referenced
+
+The scope of a local variable starts from its declaration and continues to the end of the block that contains that variable
+
+As an example if we create a for loop, variable `i` cannot be referenced outside the loop.
+
+```java
+for (int i = 1; i <= 4; i++) 
+{
+   // Scope of i starts
+   ....
+   // Scope of i ends
+}
+```
+
+This code does not work:
+
+public static void main(String[] args) 
+{
+    int a = 4;
+    int b = 7;
+    printValues();
+}
+private static void printValues() {
+    System.out.println("a is " + a + ", b is : " + b);
+}
+
+Scope of a and b is only their block, they cannot be referenced outside the main method. (We could pass them as parameters to printValues function.)
+
+Similary, if we create a new variable inside `printValues()` function and try to reach it in main method, we cannot do that.
+
+A method parameter is also a local variable: The scope of a method parameter covers the entire method but cannot be reached outside.
+
+```java
+private static int computeSquare(int a) {
+    // Scope of a starts
+    System.out.println("input is: " + a);
+    System.out.println("square of the input is : " + a * a);
+    return a * a;
+    // Scope of a ends
+}
+```
