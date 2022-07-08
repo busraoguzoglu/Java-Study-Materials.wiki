@@ -107,3 +107,26 @@ public class AppPassValueReference {
 <img width="298" alt="passbyvaluereference" src="https://user-images.githubusercontent.com/29690271/177942238-5f74bb93-9bb7-4bd0-81ff-70188331eba3.PNG">
 <img width="312" alt="passbyvaluereference2" src="https://user-images.githubusercontent.com/29690271/177943018-a81c6113-ee8b-4d6e-9457-bed939258bbd.PNG">
 
+### Method Overloading:
+
+Two or more methods can have the same name but different parameter lists, this is called **method overloading**.
+
+The Java compiler determines which method to use based on the method signature
+
+```java
+public static int max(int num1, int num2) { /** Return the max of two int values */
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+public static double max(double num1, double num2) { /** Find the max of two double values */
+    if (num1 > num2)
+        return num1;
+    else
+        return num2;
+}
+public static double max(double num1, double num2, double num3) { /** Return the max of three double values */
+    return max(max(num1, num2), num3);
+}
+```
