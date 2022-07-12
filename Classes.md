@@ -12,8 +12,8 @@ An object has a unique identity, state, and behavior. Using these, we can model 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects. Simple UML diagrams for classes "Netflix" and "Movie" are given below:
 
 
-<img width="337" alt="netflixclass" src="https://user-images.githubusercontent.com/29690271/178455999-94cf9c16-9731-49c0-a468-85a5bf5d7cbc.PNG">
+<img width="400" alt="netflixclass" src="https://user-images.githubusercontent.com/29690271/178455999-94cf9c16-9731-49c0-a468-85a5bf5d7cbc.PNG">
 
-<img width="340" alt="movieclass" src="https://user-images.githubusercontent.com/29690271/178455998-c8211a33-5006-45b1-8bb0-a42ba2b58f0f.PNG">
+<img width="420" alt="movieclass" src="https://user-images.githubusercontent.com/29690271/178455998-c8211a33-5006-45b1-8bb0-a42ba2b58f0f.PNG">
 
 
