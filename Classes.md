@@ -16,4 +16,52 @@ Classes and objects can be modeled using a UML (Unified Modeling Language) diagr
 
 <img width="420" alt="movieclass" src="https://user-images.githubusercontent.com/29690271/178455998-c8211a33-5006-45b1-8bb0-a42ba2b58f0f.PNG">
 
+### Example Class: Student
 
+How do we model a student as an object?
+
+A student class may have the following properties:
+
+* Name -> String ("Harry")
+* Age -> int (21)
+* Department -> String ("Magical Studies")
+* Class -> int (2)
+* Graduated -> boolean (false)
+* Grades -> int[] ({96, 94, 84, 76})
+* GPA -> double (3.08)
+
+And may have methods like the following:
+
+* calculateGPA -> do something with grades
+* addGrade -> add a new grade to grades list
+* changeClass -> change their class, if it is "4" make graduated status true, etc.
+
+Also, it needs to have a special class method, a **constructor**, that will create a new student.
+
+The student class will look like this:
+
+```java
+// Class name
+public class Student {
+
+    // Class data fields, class instance variables
+    public String name;
+    public int age;
+    public String department;
+    public int class;
+    public boolean graduated;
+    public int[] grades;
+    public double gpa;
+
+    // constructor: constructor is a special class method
+    Student(){
+        System.out.println("Creating a new student.");
+    }
+
+    // Class method(s)
+    public void calculateGPA() { ... }
+    public void addGrade(int grade) { ... }
+    public void changeClass(int class) { ... }
+
+}
+```
