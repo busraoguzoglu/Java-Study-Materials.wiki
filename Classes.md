@@ -10,7 +10,10 @@ An object has a unique identity, state, and behavior. Using these, we can model 
 * The behavior of an object is defined by methods. To invoke a method on an object is to ask the object to perform an action. For example a TV object may have methods like "turnOn", "turnOff", "changeChannel" etc.
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects. Simple UML diagrams for classes "Netflix" and "Movie" are given below:
-<img
-<img width="340" alt="movieclass" src="https://user-images.githubusercontent.com/29690271/178455423-feca4095-1217-4c09-8a7f-b0a2337a1efd.PNG">
- width="337" alt="netflixclass" src="https://user-images.githubusercontent.com/29690271/178455406-4cf96a31-d556-41dc-9d68-27b09a472bab.PNG">
+
+
+<img width="337" alt="netflixclass" src="https://user-images.githubusercontent.com/29690271/178455999-94cf9c16-9731-49c0-a468-85a5bf5d7cbc.PNG">
+
+<img width="340" alt="movieclass" src="https://user-images.githubusercontent.com/29690271/178455998-c8211a33-5006-45b1-8bb0-a42ba2b58f0f.PNG">
+
 
