@@ -71,3 +71,5 @@ Classes and objects can be modeled using a UML (Unified Modeling Language) diagr
 * "+" denotes public attributes or operations
 * "-" denotes private attributes or operations
 * "#" denotes protected attributes or operations
+
+We can also show relationships between different classes using different shaped lines (arrows or diamonds can denote different relationships like inheritence, dependency etc.) Those can be seen later in "Polymorphism and Inheritence"
