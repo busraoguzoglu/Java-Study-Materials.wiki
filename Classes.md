@@ -9,6 +9,13 @@ An object has a unique identity, state, and behavior. Using these, we can model 
 * The state of an object is represented by **data fields**. These are the properties of said object. For example a Student object may have "name", "GPA", "age", "class" as its data fields.
 * The behavior of an object is defined by methods. To invoke a method on an object is to ask the object to perform an action. For example a TV object may have methods like "turnOn", "turnOff", "changeChannel" etc.
 
+Remember that objects are reference types, they are different than primitive types.
+
+* For a variable of a primitive type, the value is the primitive type.
+* For a variable of a reference type, the value is a reference to where an object is located.
+
+Java provides a special method, **toString()**, which returns a string that can be used to print information about an object. We can override that method to print the information of the object that we want.
+
 ### Example Class: Student
 
 How do we model a student as an object?
@@ -90,6 +97,18 @@ Student(String name){
 
 ```
 
+### Visibility Modifiers:
+
+Visibility modifiers can be used to specify the visibility of a class and its members, it specifies how data fields and methods in a class can be accessed from outside the class.
+
+You can use the **public** visibility modifier for classes, methods, and data fields to denote 
+that they can be accessed from any other classes
+
+The **private** modifier makes methods and data fields accessible only from within its own 
+class
+
+To prevent direct modifications of data fields, you should declare the data fields private. This is known as **data field encapsulation**. Getter and setter methods can be implemented to reach and possibly modify the data fields of a class.
+
 ### UML Diagrams:
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects.
@@ -101,4 +120,6 @@ Classes and objects can be modeled using a UML (Unified Modeling Language) diagr
 * "#" denotes protected attributes or operations
 
 We can also show relationships between different classes using different shaped lines (arrows or diamonds can denote different relationships like inheritence, dependency etc.) Those can be seen later in "Polymorphism and Inheritence"
+
+
 
