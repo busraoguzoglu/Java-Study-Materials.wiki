@@ -65,3 +65,6 @@ Main application can use the Student or other classes, if they are in the same d
 ### UML Diagrams:
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects.
+
+<img width="365" alt="UML1" src="https://user-images.githubusercontent.com/29690271/179385913-0ca3e956-5e05-47b1-bd85-349c7ddc0962.PNG">
+
