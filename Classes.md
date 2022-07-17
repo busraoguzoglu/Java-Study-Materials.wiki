@@ -148,6 +148,41 @@ class
 
 To prevent direct modifications of data fields, you should declare the data fields private. This is known as **data field encapsulation**. Getter and setter methods can be implemented to reach and possibly modify the data fields of a class.
 
+### Immutable Class:
+
+If a class is immutable, then all its data fields must be private and it cannot contain public 
+setter methods for any data fields. A class with all private data fields and no mutators is not necessarily immutable. For example, the following Student class has all private data fields 
+and no setter methods, but it is not an immutable class:
+
+```java
+public class Student {
+  private int id;
+  private String name;
+  private java.util.Date dateCreated;
+ 
+  public Student(int ssn, String newName) {
+      id = ssn;
+      name = newName;
+      dateCreated = new java.util.Date();
+ }
+
+ public int getId() {
+     return id;
+ }
+
+ public String getName() {
+     return name;
+ }
+
+ public java.util.Date getDateCreated() { 
+     return dateCreated;
+ }
+}
+```
+
+As shown in the following code, the data field dateCreated is returned using the getDateCreated() method. This is a reference to a Date object. Through this reference, the 
+content for dateCreated can be changed. (Remember: Pass by reference, objects are not primitive type and `Date` is an object.)
+
 ### UML Diagrams:
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects.
