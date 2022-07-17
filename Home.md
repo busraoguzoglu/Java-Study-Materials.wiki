@@ -15,3 +15,5 @@ This wiki contains simple study materials for beginners.
 ## 4. Classes: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Classes)
 
 ## 5. Inheritance and Polymorphism: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Inheritance-and-Polymorphism)
+
+## 6. Abstract Classes and Interfaces: [Here!](https://github.com/busraoguzoglu/Java-Study-Materials/wiki/Abstract-Classes-and-Interfaces)
