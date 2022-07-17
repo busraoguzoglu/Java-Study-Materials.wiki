@@ -68,6 +68,6 @@ Classes and objects can be modeled using a UML (Unified Modeling Language) diagr
 
 <img width="365" alt="UML1" src="https://user-images.githubusercontent.com/29690271/179385913-0ca3e956-5e05-47b1-bd85-349c7ddc0962.PNG">
 
-* + denotes public attributes or operations
-* - denotes private attributes or operations
-* # denotes protected attributes or operations
+* "+" denotes public attributes or operations
+* "-" denotes private attributes or operations
+* "#" denotes protected attributes or operations
