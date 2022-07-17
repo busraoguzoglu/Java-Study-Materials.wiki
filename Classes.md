@@ -66,12 +66,14 @@ Main application can use the Student or other classes, if they are in the same d
 
 We can create objects using a special class method, called **constructor**. These methods do not have a return type (not even void), and their name should be the same as the class name. They create the objects and initialize them. We can set the data fields of the object inside the constructor, and can change and reach them later using getter and setter methods.
 
-You can have multiple constructors with the same name but different signatures (they can be overloaded)
+You can have multiple constructors with the same name but different signatures (they can be overloaded). A no argument default constructor is provided by Java for each class (inherited from Object).
+
+The keyword **this** usually is used in constructors. It refers to the object itself. You can use this to reference the object’s instance members. It can also be used to invoke another constructor of the same class.
 
 ```java
-
 // Constructors:
 
+// Default constructor
 Student(){
     System.out.println("Creating a default student.");
 }
@@ -79,6 +81,11 @@ Student(){
 Student(String name, int age){
     this.name = name;
     this.age = age;
+}
+
+// A constructor using this keyword
+Student(String name){
+    this(name, 18);
 }
 
 ```
