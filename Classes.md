@@ -66,6 +66,23 @@ Main application can use the Student or other classes, if they are in the same d
 
 We can create objects using a special class method, called **constructor**. These methods do not have a return type (not even void), and their name should be the same as the class name. They create the objects and initialize them. We can set the data fields of the object inside the constructor, and can change and reach them later using getter and setter methods.
 
+You can have multiple constructors with the same name but different signatures (they can be overloaded)
+
+```java
+
+// Constructors:
+
+Student(){
+    System.out.println("Creating a default student.");
+}
+
+Student(String name, int age){
+    this.name = name;
+    this.age = age;
+}
+
+```
+
 ### UML Diagrams:
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects.
