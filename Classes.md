@@ -106,10 +106,35 @@ of the same class are affected.
 
 As an example, 'radius' of a circle should NOT be static. Because we may want to create circles with different radius. But we may have another variable like `numberOfObjects`, which will hold how many circles we have created so far, and it makes sense for it to be a static variable.
 
+```java
+static int numberOfObjects = 0;
+
+    static int getNumberObjects() {
+        return numberOfObjects;
+    }
+
+    // Constructors
+    /** Construct a circle object */
+    Circle() {
+        // Calling the other constructor
+        this(1, 2, 2);
+        //this.radius = 1;
+        numberOfObjects++;
+    }
+
+    /** Construct a circle object with its radius*/
+    Circle(double radius) {
+        this.radius = radius;
+        numberOfObjects++;
+    }
+```
+
 Java supports static methods as well as static variables. Static methods can be called without creating an instance of the class.
 
 Constants in a class are shared by all objects of the class. Thus, constants should be declared 
 as final static. For example, the constant PI in the Math class can be defined as final static.
+
+`final static double PI = 3.14159265358979323846;`
 
 ### Visibility Modifiers:
 
