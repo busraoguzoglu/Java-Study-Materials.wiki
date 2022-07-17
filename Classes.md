@@ -62,6 +62,10 @@ Each class is defined in its own file, named as the class itself ("Student.java"
 
 Main application can use the Student or other classes, if they are in the same directory.
 
+### Creating Objects:
+
+We can create objects using a special class method, called **constructor**. These methods do not have a return type (not even void), and their name should be the same as the class name. They create the objects and initialize them. We can set the data fields of the object inside the constructor, and can change and reach them later using getter and setter methods.
+
 ### UML Diagrams:
 
 Classes and objects can be modeled using a UML (Unified Modeling Language) diagram. From those diagrams, we can see the properties and methods of an object as well as the relationship between different objects.
@@ -73,3 +77,4 @@ Classes and objects can be modeled using a UML (Unified Modeling Language) diagr
 * "#" denotes protected attributes or operations
 
 We can also show relationships between different classes using different shaped lines (arrows or diamonds can denote different relationships like inheritence, dependency etc.) Those can be seen later in "Polymorphism and Inheritence"
+
