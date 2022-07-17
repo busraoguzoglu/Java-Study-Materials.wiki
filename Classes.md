@@ -97,6 +97,20 @@ Student(String name){
 
 ```
 
+### Static Variables and Constants:
+
+If you want all the instances of a class to share data, use static variables, also known as 
+class variables. Static variables store values for the variables in a common memory location. 
+Because of this common location, if one object changes the value of a static variable, all objects 
+of the same class are affected.
+
+As an example, 'radius' of a circle should NOT be static. Because we may want to create circles with different radius. But we may have another variable like `numberOfObjects`, which will hold how many circles we have created so far, and it makes sense for it to be a static variable.
+
+Java supports static methods as well as static variables. Static methods can be called without creating an instance of the class.
+
+Constants in a class are shared by all objects of the class. Thus, constants should be declared 
+as final static. For example, the constant PI in the Math class can be defined as final static.
+
 ### Visibility Modifiers:
 
 Visibility modifiers can be used to specify the visibility of a class and its members, it specifies how data fields and methods in a class can be accessed from outside the class.
