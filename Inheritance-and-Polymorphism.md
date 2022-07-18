@@ -87,9 +87,6 @@ automatically put `super();` at the first line.)
 Since subclass constructors automatically invoke superclass’s nor-arg constructor, we need to write no-arg constructor
 if we want to extend a class.
 
-
-## Polymorphism:
-
 ### Overloading and Overriding:
 
 Difference between overloading and overriding is subtle, so it is possible to mix two
@@ -127,6 +124,32 @@ System.out.println("Overloading.." + i);
 }
 }
 ```
+
+### 'Final' Keyword:
+
+You may want to prevent classes from being extended: Use the **final** modifier to indicate 
+that a class is final and cannot be extended.
+
+````java
+public final class Person {
+public String name;
+public int age;
+Person() {
+}
+}
+````
+
+You also can define a method to be final: Final methods cannot be overridden.
+
+````java
+public final void increaseAge() {
+age = age + 1;
+}
+````
+
+## Polymorphism:
+
+
 
 ### Dynamic Binding:
 
