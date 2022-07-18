@@ -48,7 +48,8 @@ GPA = 1.0;
 }
 ````
 
-Calling methods:
+Calling methods: (Use of super.methodName() is only required if the subclass contains a method with the 
+same name, and you need to call superclass method)
 
 ````java
 public class Student extends Person {
