@@ -25,6 +25,41 @@ public class SubClassName extends SuperClassName {
 }
 ````
 
+### 'Super' Keyword:
+
+The keyword **super** refers to the superclass and can be used to invoke the superclass’s 
+methods and constructors
+
+It can be used in two ways: 1) Call a superclass constructor 2) Call a superclass method
+
+Calling constructor:
+
+````java
+public class Student extends Person {
+public double GPA;
+Student() {
+super();
+GPA = 1.0;
+}
+Student(String name, int age, double GPA) {
+super(name, age);
+GPA = 1.0;
+}
+}
+````
+
+Calling methods:
+
+````java
+public class Student extends Person {
+@Override
+public String toString() {
+return super.toString() + ", GPA: " + GPA;
+}
+}
+````
+
+
 ## Polymorphism:
 
 ### Overloading and Overriding:
