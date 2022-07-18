@@ -20,8 +20,8 @@ We do not need to write superclass’s data fields and methods in the subclass. 
 
 ````java
 public class SubClassName extends SuperClassName {
-// instance variables
-// methods
+    // instance variables
+    // methods
 }
 ````
 
@@ -36,15 +36,16 @@ Calling constructor:
 
 ````java
 public class Student extends Person {
-public double GPA;
-Student() {
-super();
-GPA = 1.0;
+    public double GPA;
+    Student() {
+        super();
+        GPA = 1.0;
 }
-Student(String name, int age, double GPA) {
-super(name, age);
-GPA = 1.0;
-}
+
+    Student(String name, int age, double GPA) {
+        super(name, age);
+        GPA = 1.0;
+    }
 }
 ````
 
@@ -53,10 +54,10 @@ same name, and you need to call superclass method)
 
 ````java
 public class Student extends Person {
-@Override
-public String toString() {
-return super.toString() + ", GPA: " + GPA;
-}
+    @Override
+    public String toString() {
+        return super.toString() + ", GPA: " + GPA;
+    }
 }
 ````
 
@@ -70,11 +71,11 @@ This is called constructor chaining:
 
 ````java
 public class Student extends Person {
-public double GPA;
-Student(String name, int age, double GPA) {
-super(name, age);
-GPA = 1.0;
-}
+    public double GPA;
+    Student(String name, int age, double GPA) {
+        super(name, age);
+        GPA = 1.0;
+    }
 }
 ````
 
@@ -100,28 +101,28 @@ annotation will be shown:
 
 ```java
 public class OverridingVsOverloading {
-public static void main(String[] args) {
-A a = new A();
-a.p(10);
-a.p(10.0);
-}
+    public static void main(String[] args) {
+        A a = new A();
+        a.p(10);
+        a.p(10.0);
+    }
 }
 class B {
-public void p(double i) {
-System.out.println(i * 2);
-}
+    public void p(double i) {
+        System.out.println(i * 2);
+    }
 }
 class A extends B {
-// This method overrides the method in B
-@Override
-public void p(double i) {
-System.out.println("Overriding.." + i);
+    // This method overrides the method in B
+    @Override
+    public void p(double i) {
+        System.out.println("Overriding.." + i);
 }
 
 // This method overloads the method in B
-public void p(int i) {
-System.out.println("Overloading.." + i);
-}
+    public void p(int i) {
+        System.out.println("Overloading.." + i);
+    }
 }
 ```
 
@@ -132,10 +133,10 @@ that a class is final and cannot be extended.
 
 ````java
 public final class Person {
-public String name;
-public int age;
-Person() {
-}
+    public String name;
+    public int age;
+    Person() {
+    }
 }
 ````
 
@@ -143,7 +144,7 @@ You also can define a method to be final: Final methods cannot be overridden.
 
 ````java
 public final void increaseAge() {
-age = age + 1;
+    age = age + 1;
 }
 ````
 
@@ -216,22 +217,22 @@ instanceof operator. Aim is to let compiler know that an object belonging to a s
 
 ```java
 public static void main(String[] args) {
-// Create and initialize two objects
-Object object1 = new Teacher();
-Object object2 = new Student();
-// Display circle and rectangle
-displayObject(object1);
-displayObject(object2);
+    // Create and initialize two objects
+    Object object1 = new Teacher();
+    Object object2 = new Student();
+    // Display circle and rectangle
+    displayObject(object1);
+    displayObject(object2);
 }
 /** A method for displaying an object */
 public static void displayObject(Object object) {
-if (object instanceof Teacher) {
-System.out.println("This is a teacher " +
-((Teacher)object).toString());
-}
-else if (object instanceof Student) {
-System.out.println("This is a student " +
-((Student)object).toString());
-}
+    if (object instanceof Teacher) {
+        System.out.println("This is a teacher " +
+        ((Teacher)object).toString());
+    }
+    else if (object instanceof Student) {
+        System.out.println("This is a student " +
+        ((Student)object).toString());
+    }
 }
 ```
