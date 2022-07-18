@@ -3,6 +3,28 @@
 <img width="382" alt="inheritence" src="https://user-images.githubusercontent.com/29690271/179514667-7ac477fe-4eac-44fe-b145-be14062219fc.PNG">
 
 
+`shape` is a **superclass** (or a parent class, or a base class). `Rectangle`, `Triangle` and `Circle` are **subclasses**. They are an extension of the Shape
+class: They cover Shape attributes/methods and adds new attributes/methods.
+
+### UML Diagram:
+
+<img width="150" alt="inheritence2" src="https://user-images.githubusercontent.com/29690271/179518476-07b7beeb-ad27-45fe-8d6b-289905f2e6b0.PNG">
+
+Arrow towards the super class denotes the inheritance relationship (Circle class is derived from Shape class)
+
+'#' denotes the **protected** visibility modifier. A subclass cannot access superclass’s private members, if you want to have a data fields or method that can be accessed from subclasses, but not accessible from the other external classes, define them as protected.
+
+We do not need to write superclass’s data fields and methods in the subclass. They are implicitly defined.
+
+### Subclass Declaration:
+
+````java
+public class SubClassName extends SuperClassName {
+// instance variables
+// methods
+}
+````
+
 ## Polymorphism:
 
 ### Overloading and Overriding:
