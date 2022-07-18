@@ -1,5 +1,8 @@
 ## Inheritence:
 
+<img width="382" alt="inheritence" src="https://user-images.githubusercontent.com/29690271/179514667-7ac477fe-4eac-44fe-b145-be14062219fc.PNG">
+
+
 ## Polymorphism:
 
 ### Overloading and Overriding:
