@@ -81,7 +81,7 @@ GPA = 1.0;
 In this example, constructor of Person will be invoked first, then Student constructor.
 
 If a subclass constructor does not call any constructor, the compiler automatically puts 
-super() as the first statement. (If we did not put `super(name, age);` in the example, the constructor would 
+super() as the first statement. (If we did not put `super(name, age);` in the example, the compiler would 
 automatically put `super();` at the first line.)
 
 
