@@ -162,6 +162,8 @@ public static void main(String[] args) {
 }
 ````
 
+Here, declared type of object a is 'Shape', however its actual type is 'Circle'. With polymorphism, these two can be different.
+
 We can define a `Shape` array that can hold objects of Circle, Rectangle, Triangle and Shape. This is very helpful if we want to define a more general structure.
 
 ````java
@@ -176,29 +178,34 @@ public static void main(String[] args) {
 ### Dynamic Binding:
 
 We will see an example of dynamic binding by seeing following terms at first:
+
 - Actual Type
 - Declared Type
+
 The type that declares a variable is called the variable’s declared type. A variable
 of a reference type (not a primitive type like int, float etc.) can hold a null value or a
 reference to an instance of the declared type. The instance may be created using the
 constructor of the declared type or its subtype (one of the subtypes, or sub-subtypes).
 The actual type of the variable is the actual class for the object referenced by the
 variable.
+
+Which method is invoked by the variable is determined by the **actual type** and this is known as **dynamic binding**. Java decides which method is invoked at runtime
+
 An example can be seen below:
 
 ```java
 public class DynamicBindingDemo {
-public static void main(String[] args) {
-// Declared type for o = ’Object’
-// Actual type for o = ’Person’
-Object o = new Person(); //Polymorphic Call
-Person s = new Student();
-method(o);
-method(s);
+    public static void main(String[] args) {
+        // Declared type for o = ’Object’
+        // Actual type for o = ’Person’
+        Object o = new Person(); //Polymorphic Call
+        Person s = new Student();
+        method(o);
+        method(s);
 }
-public static void method(Object x) { //Dynamic Binding
-System.out.println(x.toString());
-}
+    public static void method(Object x) { //Dynamic Binding
+        System.out.println(x.toString());
+    }
 }
 ```
 
