@@ -84,6 +84,9 @@ If a subclass constructor does not call any constructor, the compiler automatica
 super() as the first statement. (If we did not put `super(name, age);` in the example, the compiler would 
 automatically put `super();` at the first line.)
 
+Since subclass constructors automatically invoke superclass’s nor-arg constructor, we need to write no-arg constructor
+if we want to extend a class.
+
 
 ## Polymorphism:
 
