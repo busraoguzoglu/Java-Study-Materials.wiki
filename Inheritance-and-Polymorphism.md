@@ -60,6 +60,30 @@ return super.toString() + ", GPA: " + GPA;
 }
 ````
 
+### Constructor Chaining:
+
+When constructing an object of a subclass, the subclass constructor first invokes its 
+superclass constructor
+
+This process continues until the last constructor along the inheritance hierarchy is called. 
+This is called constructor chaining:
+
+````java
+public class Student extends Person {
+public double GPA;
+Student(String name, int age, double GPA) {
+super(name, age);
+GPA = 1.0;
+}
+}
+````
+
+In this example, constructor of Person will be invoked first, then Student constructor.
+
+If a subclass constructor does not call any constructor, the compiler automatically puts 
+super() as the first statement. (If we did not put `super(name, age);` in the example, the constructor would 
+automatically put `super();` at the first line.)
+
 
 ## Polymorphism:
 
