@@ -147,9 +147,31 @@ age = age + 1;
 }
 ````
 
+
+
 ## Polymorphism:
 
+Polymorphism means that a variable of a supertype (an object of the super/parent class) can refer to a subtype (child/subclass) object.
 
+A superclass variable can store subclass objects:
+
+````java
+public static void main(String[] args) {
+    Shape a = new Circle();
+    Shape b = new Rectangle();
+}
+````
+
+We can define a `Shape` array that can hold objects of Circle, Rectangle, Triangle and Shape. This is very helpful if we want to define a more general structure.
+
+````java
+public static void main(String[] args) {
+    Shape[] array = new Shape[1000];
+    array [0] = new Circle();
+    array [1] = new Rectangle();
+    array [2] = new Shape();
+}
+````
 
 ### Dynamic Binding:
 
