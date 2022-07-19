@@ -144,7 +144,14 @@ You can use the **public** visibility modifier for classes, methods, and data fi
 that they can be accessed from any other classes
 
 The **private** modifier makes methods and data fields accessible only from within its own 
-class
+class.
+
+If you do not use a modifier for the class, attributes, methods or the constructor, they will be only accessible by classes in the same package. 
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 To prevent direct modifications of data fields, you should declare the data fields private. This is known as **data field encapsulation**. Getter and setter methods can be implemented to reach and possibly modify the data fields of a class.
 
